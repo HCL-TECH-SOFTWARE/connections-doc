@@ -1,27 +1,33 @@
 [{
     "version": "latest", 
-	"title": "v8-cr15", 
-	"aliases": ["latest"]
+    "title": "v8-cr16", 
+    "aliases": ["latest"]
+  },
+  {
+    "version": "v8-cr15", 
+    "title": "v8-cr15", 
+    "aliases": []
   },
   {
     "version": "v8-cr14", 
-	"title": "v8-cr14", 
-	"aliases": []
+    "title": "v8-cr14", 
+    "aliases": []
   },
   {
     "version": "v8-cr13", 
-	"title": "v8-cr13", 
-	"aliases": []
-  },
-  {
-    "version": "v8-cr12", 
-	"title": "v8-cr12", 
-	"aliases": []
+    "title": "v8-cr13", 
+    "aliases": []
   },
   {
     "version": "Archive",
     "title": "Archive",
     "aliases": ["push"]
+  },
+  {
+    "version": "v8-cr12", 
+    "title": "v8-cr12", 
+    "aliases": [],
+    "properties": { "hidden": true }
   },
   {
     "version": "v8-cr11", 
